@@ -1,0 +1,62 @@
+<html>
+<head>
+  <title>Rumah Anjing</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav>
+  <div class="logo">🐶 Rumah Anjing</div>
+
+  <ul class="menu">
+    <li><a href="#">Home</a></li>
+
+    <li class="dropdown">
+      <a href="#">Jenis Anjing ▾</a>
+      <ul class="submenu">
+        <li><a href="#">Golden</a></li>
+        <li><a href="#">Husky</a></li>
+        <li><a href="#">Bulldog</a></li>
+      </ul>
+    </li>
+
+    <li class="dropdown">
+      <a href="#">Perawatan ▾</a>
+      <ul class="submenu">
+        <li><a href="#">Makanan</a></li>
+        <li><a href="#">Kesehatan</a></li>
+        <li><a href="#">Training</a></li>
+      </ul>
+    </li>
+
+    <li><a href="#">Tentang</a></li>
+  </ul>
+</nav>
+
+<header class="hero">
+  <h1>Selamat Datang di Rumah Anjing 🏠</h1>
+  <p>Tempat terbaik untuk sahabat berbulu Anda</p>
+</header>
+
+<section class="gallery">
+  <img src="img1.jfif" onclick="openImage(this.src)">
+  <img src="img2.jfif" onclick="openImage(this.src)">
+  <img src="img3.jfif" onclick="openImage(this.src)">
+  <img src="img4.jfif" onclick="openImage(this.src)">
+  <img src="img6.jfif" onclick="openImage(this.src)">
+  <img src="img1.jfif" onclick="openImage(this.src)">
+</section>
+
+<div id="popup" class="popup">
+  <div class="popup-content">
+    <img id="popupImg">
+    <button class="close-btn" onclick="closeImage()">Tutup</button>
+  </div>
+</div>
+<div class="buttons">
+      <button class="submit" onclick="submitImage()">Submit</button>
+      <button class="cancel" onclick="closeImage()">Cancel</button>
+
+<script src="script.js"></script>
+</body>
+</html>
